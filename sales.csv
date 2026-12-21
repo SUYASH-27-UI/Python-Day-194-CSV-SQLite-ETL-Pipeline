@@ -1,0 +1,7 @@
+order_id,customer,amount
+101,Rahul,1500
+102,Priya,2500
+103,Amit,-500
+104,Neha,3200
+105,Rahul,invalid
+106,Sam,1800
